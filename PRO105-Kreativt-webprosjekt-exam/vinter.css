@@ -1,0 +1,164 @@
+/* Karl har kodet denne siden */
+body {
+  margin: 0;
+}
+
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bakgrunnsBilde {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tilbakeKnapp {
+  position: absolute;
+  top: 78%;
+  left: 4%;
+  color: #ffffff;
+  background-color: #49b4ea;
+  padding: 1% 2%;
+  font-family: verdana;
+  font-size: 1.5vw;
+  border-style: outset;
+  border-color: #ffffff;
+  border-radius: 6px;
+  border-width: 3px;
+  transition: transform 0.3s;
+}
+
+.tilbakeKnapp:hover {
+  color: #315aff;
+  background-color: #ffffff;
+  border-color: #315aff;
+}
+
+.tilbakeKnapp:active {
+  color: #ffffff;
+  background-color: #315aff;
+  border-color: #3430b6;
+  border-style: inset;
+}
+
+h1 {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: verdana;
+  font-size: 3vw;
+  color: #00b4f6;
+  text-shadow: -4px -4px #47616c;
+  border: 5px outset #28a2ff;
+  background-color: white;
+  border-radius: 50px;
+  padding: 1%;
+}
+
+h1:hover {
+  color: #30a8e4;
+  text-shadow: -4px -4px #7bcbfd;
+  border: 5px outset #1289a1d0;
+  background-color: white;
+  transition: 0.5s;
+}
+
+.aktiviteterTekst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: verdana;
+  font-size: 1vw;
+  font-weight: bold;
+  color: #0f77c7;
+  background-color: #ffffffbf;
+  border: 5px inset #28a2ff;
+  box-shadow: 15px 16px 8px -9px #2b2b2b;
+  border-radius: 5px;
+  padding: 2%;
+}
+
+.paragraf {
+  position: absolute;
+  top: 59%;
+  left: 80%;
+  width: 20%;
+  transform: translate(-50%, -50%);
+  color: #0f77c7;
+  font-family: verdana;
+  font-weight: bold;
+  background-color: #ffffffcc;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  border: 5px solid #28a2ff;
+  box-shadow: 0px 4px 10px #000;
+  font-size: 1vw;
+}
+
+.snomann {
+  position: absolute;
+  bottom: 5%;
+  left: 33%;
+  width: 13vw;
+  animation: vugge 3s infinite ease-in-out;
+}
+
+@keyframes vugge {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+.donald {
+  position: absolute;
+  bottom: 45%;
+  left: 32%;
+  width: 5vw;
+  animation: vugge 3s infinite ease-in-out;
+}
+
+.mikke {
+  position: absolute;
+  bottom: 9%;
+  left: 86%;
+  width: 11vw;
+  transition: transform 0.3s;
+}
+
+.mikke:hover {
+  transform: scale(1.2);
+}
+
+.nisse {
+  position: absolute;
+  top: 20%;
+  right: -20%;
+  width: 15vw;
+  visibility: hidden;
+}
+
+.mikke:hover + .nisse {
+  visibility: visible;
+  animation: flyNisse 5s ease-in-out forwards;
+}
+
+@keyframes flyNisse {
+  0% {
+    right: -20%;
+  }
+  100% {
+    right: 120%;
+  }
+}

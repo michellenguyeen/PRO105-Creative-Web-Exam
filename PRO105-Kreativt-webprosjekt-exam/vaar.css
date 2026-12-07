@@ -1,0 +1,208 @@
+/* Michelle har kodet denne siden*/
+body {
+  margin: 0;
+}
+
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bakgrunnsBilde {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes mikkeVaarMove {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(5deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.mikkeVaar {
+  position: absolute;
+  top: 55%;
+  left: 82%;
+  width: 10vw;
+  animation-name: mikkeVaarMove;
+  animation-iteration-count: infinite;
+  animation-duration: 4s;
+}
+
+@keyframes sommerfuglMove {
+  50% {
+    top: 15%;
+    left: 80%;
+    transform: rotate(25deg);
+  }
+
+  100% {
+    top: -17%;
+    left: 60%;
+    transform: rotate(-10deg);
+  }
+}
+
+.sommerFugl {
+  position: absolute;
+  top: 55%;
+  left: 101%;
+  width: 6vw;
+  animation-name: sommerfuglMove;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+}
+
+@keyframes sommerfuglgulMove {
+  25% {
+    top: 50%;
+    left: 10%;
+    transform: rotate(-20deg);
+  }
+  50% {
+    top: 15%;
+    left: 20%;
+    transform: rotate(10deg);
+  }
+  75% {
+    top: 15%;
+    left: 20%;
+    transform: rotate(-10deg);
+  }
+
+  100% {
+    top: -17%;
+    left: 22%;
+    transform: rotate(-25deg);
+  }
+}
+
+.sommerfuglGul {
+  position: absolute;
+  top: 60%;
+  left: -1%;
+  width: 6vw;
+  animation-name: sommerfuglgulMove;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+}
+
+h1 {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: verdana;
+  font-size: 3vw;
+  color: #ffeb12;
+  text-shadow: -4px -4px #dd9c56;
+  border: 5px outset #fff428;
+  background-color: white;
+  border-radius: 50px;
+  padding: 1%;
+}
+
+h1:hover {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: verdana;
+  font-size: 3vw;
+  color: #f6e100;
+  text-shadow: -4px -4px #f56333;
+  border: 5px outset #96e133;
+  background-color: white;
+  border-radius: 50px;
+  padding: 1%;
+  transition-property: transform;
+  transition: 0.5s;
+}
+
+.aktiviteterTekst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: verdana;
+  font-size: 1vw;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #ffc573;
+  border: 5px inset #fff428;
+  box-shadow: 15px 16px 8px -9px #2b2b2b;
+  border-radius: 5px;
+  padding: 2%;
+}
+
+p {
+  position: absolute;
+  font-size: 1vw;
+  top: 82%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-family: verdana;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #ffc573;
+  border: 8px ridge #fff428;
+  border-radius: 5px;
+  padding: 1%;
+}
+
+.tilbakeKnapp {
+  position: absolute;
+  top: 78%;
+  left: 4%;
+  color: #ffffff;
+  background-color: #ffdd00;
+  padding: 1% 2%;
+  font-family: verdana;
+  font-size: 1.5vw;
+  border-style: outset;
+  border-color: #ffffff;
+  border-radius: 6px;
+  border-width: 3px;
+  transition-property: transform;
+  transition: 0.3s;
+}
+
+.tilbakeKnapp:hover {
+  position: absolute;
+  top: 78%;
+  left: 4%;
+  color: #ffdd00;
+  background-color: #ffffff;
+  padding: 1% 2%;
+  font-family: verdana;
+  font-size: 1.5vw;
+  border-style: outset;
+  border-color: #ffdd00;
+  border-radius: 6px;
+  border-width: 3px;
+}
+
+.tilbakeKnapp:active {
+  position: absolute;
+  color: #ffffff;
+  background-color: #bcf671;
+  border-color: #96e133;
+  border-style: inset;
+}
